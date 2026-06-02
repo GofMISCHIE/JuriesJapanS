@@ -1,0 +1,63 @@
+:root {
+    --sidebar-width: 200px;
+    --sidebar-bg: #FFFFFF;
+    --header-bg: #110E24;
+    --menu-bg: #80162B;
+    --card-bg: #F8E7E9;
+    --accent-gold: #FFD700;
+    --text-white: #FFFFFF;
+    --text-black: #000000;
+    --placeholder-gray: #E0E0E0;
+    --maroon-btn: #80162B;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    background-color: var(--menu-bg);
+    overflow-x: hidden;
+    width: 100%;
+    position: relative;
+}
+
+* {
+    box-sizing: inherit;
+    max-width: 100%;
+}
+
+#root {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+.main-content {
+    margin-left: var(--sidebar-width);
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    width: calc(100% - var(--sidebar-width));
+    min-width: 0;
+    position: relative;
+    overflow-x: hidden;
+}
+
+@media (max-width: 768px) {
+    :root {
+        --sidebar-width: 70px;
+    }
+    
+    .main-content {
+        margin-left: var(--sidebar-width);
+    }
+}
+
+@media (max-width: 480px) {
+    :root {
+        --sidebar-width: 60px;
+    }
+}
